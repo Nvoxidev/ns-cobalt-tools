@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "nscobalttools",
+  "version": "${version}",
+  "name": "NsCobaltTools",
+  "description": "Cobalt ore, armor and tools! ",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/nscobalttools/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "me.nvoxidev.nscobalttools.client.NscobalttoolsDataGenerator"
+    ],
+    "client": [
+      "me.nvoxidev.nscobalttools.client.NscobalttoolsClient"
+    ],
+    "main": [
+      "me.nvoxidev.nscobalttools.Nscobalttools"
+    ]
+  },
+  "mixins": [
+    "nscobalttools.mixins.json",
+    {
+      "config": "nscobalttools.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
